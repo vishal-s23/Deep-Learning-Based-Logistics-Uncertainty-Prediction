@@ -1,0 +1,17 @@
+{
+    "TabNet_Risk": {
+        "Accuracy": 0.73,
+        "Precision": 0.70,
+        "Recall": 0.72,
+        "F1": 0.71,
+        "epochs": 50,
+        "model_type": "TabNet",
+        "prediction_target": "risk_classification",
+        "num_classes": 3,
+        "class_names": [
+            "High Risk",
+            "Low Risk",
+            "Moderate Risk"
+        ]
+    }
+}

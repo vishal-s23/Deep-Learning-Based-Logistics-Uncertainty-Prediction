@@ -1,0 +1,121 @@
+{
+    "project_info": {
+        "project_name": "Logistics Prediction Models",
+        "dataset": "logistics_dataset.csv",
+        "total_samples": 32065,
+        "total_features": 26,
+        "compilation_date": "2026-02-23 12:33:18"
+    },
+    "models": {
+        "time_prediction": {
+            "ann_time": {
+                "ANN_Time": {
+                    "RMSE": 2.0865005016550504,
+                    "MAE": 1.8549983798892835,
+                    "R2": 0.3329083572394358,
+                    "epochs": 50,
+                    "model_type": "ANN",
+                    "prediction_target": "delivery_time_deviation"
+                }
+            },
+            "tabnet_time": {
+                "TabNet_Time": {
+                    "RMSE": 2.078181098875581,
+                    "MAE": 1.8552698114757702,
+                    "R2": 0.3382174763405882,
+                    "epochs": 50,
+                    "model_type": "TabNet",
+                    "prediction_target": "delivery_time_deviation"
+                }
+            }
+        },
+        "cost_prediction": {
+            "ann_cost": {
+                "ANN_Cost": {
+                    "RMSE": 155.72894917012914,
+                    "MAE": 137.81665158907106,
+                    "R2": 0.4775380956925921,
+                    "epochs": 50,
+                    "model_type": "ANN",
+                    "prediction_target": "shipping_costs"
+                }
+            },
+            "tabnet_cost": {
+                "TabNet_Cost": {
+                    "RMSE": 155.54572758969573,
+                    "MAE": 137.83127758673098,
+                    "R2": 0.47876676876013247,
+                    "epochs": 50,
+                    "model_type": "TabNet",
+                    "prediction_target": "shipping_costs"
+                }
+            }
+        }
+    },
+    "model_comparison": {
+        "time_prediction": {
+            "best_rmse": {
+                "model": "tabnet_time",
+                "value": 2.078181098875581
+            },
+            "best_mae": {
+                "model": "ann_time",
+                "value": 1.8549983798892835
+            },
+            "best_r2": {
+                "model": "tabnet_time",
+                "value": 0.3382174763405882
+            },
+            "all_models": {
+                "ann_time": {
+                    "RMSE": 2.0865005016550504,
+                    "MAE": 1.8549983798892835,
+                    "R2": 0.3329083572394358
+                },
+                "tabnet_time": {
+                    "RMSE": 2.078181098875581,
+                    "MAE": 1.8552698114757702,
+                    "R2": 0.3382174763405882
+                }
+            }
+        },
+        "cost_prediction": {
+            "best_rmse": {
+                "model": "tabnet_cost",
+                "value": 155.54572758969573
+            },
+            "best_mae": {
+                "model": "ann_cost",
+                "value": 137.81665158907106
+            },
+            "best_r2": {
+                "model": "tabnet_cost",
+                "value": 0.47876676876013247
+            },
+            "all_models": {
+                "ann_cost": {
+                    "RMSE": 155.72894917012914,
+                    "MAE": 137.81665158907106,
+                    "R2": 0.4775380956925921
+                },
+                "tabnet_cost": {
+                    "RMSE": 155.54572758969573,
+                    "MAE": 137.83127758673098,
+                    "R2": 0.47876676876013247
+                }
+            }
+        }
+    },
+    "summary": {
+        "total_models_trained": 4,
+        "time_prediction_models": 2,
+        "cost_prediction_models": 2,
+        "best_time_model": "tabnet_time",
+        "best_cost_model": "tabnet_cost",
+        "training_epochs": 50,
+        "key_findings": [
+            "Best time prediction R\u00b2: 0.3382",
+            "Best cost prediction R\u00b2: 0.4788"
+        ]
+    }
+}

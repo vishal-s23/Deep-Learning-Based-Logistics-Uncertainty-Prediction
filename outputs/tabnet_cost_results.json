@@ -1,0 +1,10 @@
+{
+    "TabNet_Cost": {
+        "RMSE": 155.46797892335337,
+        "MAE": 138.2658036697559,
+        "R2": 0.47928770959296707,
+        "epochs": 50,
+        "model_type": "TabNet",
+        "prediction_target": "shipping_costs"
+    }
+}

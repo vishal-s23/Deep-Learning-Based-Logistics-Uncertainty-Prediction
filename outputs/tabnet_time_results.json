@@ -1,0 +1,10 @@
+{
+    "TabNet_Time": {
+        "RMSE": 2.077745958168108,
+        "MAE": 1.8558909721023464,
+        "R2": 0.3384945824768125,
+        "epochs": 50,
+        "model_type": "TabNet",
+        "prediction_target": "delivery_time_deviation"
+    }
+}

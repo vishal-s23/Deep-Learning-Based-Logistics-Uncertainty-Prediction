@@ -1,0 +1,14 @@
+{
+    "ANN_Risk": {
+        "Accuracy": 0.9893965382816154,
+        "epochs": 50,
+        "model_type": "ANN",
+        "prediction_target": "risk_classification",
+        "num_classes": 3,
+        "class_names": [
+            "High Risk",
+            "Low Risk",
+            "Moderate Risk"
+        ]
+    }
+}
